@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop Flowers — Florea</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="announcement">
+    ✦ Free Delivery on Orders Above ₹999 &nbsp; | &nbsp; Same Day Delivery in Select Cities
+</div>
+
+<header class="navbar">
+    <a href="index.html" class="logo">
+        <span>florea</span>
+        <small>BLOOM STORIES</small>
+    </a>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="shop.html" class="active">Shop</a>
+        <a href="occasions.html">Occasions</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+        <button class="icon-btn" onclick="openSearch()">⌕</button>
+        <a href="login.html" class="icon-btn">♙</a>
+        <a href="cart.html" class="cart-icon">♧<span id="cartCount">0</span></a>
+        <button class="theme-btn" onclick="toggleTheme()">☾</button>
+    </div>
+</header>
+
+
+<section class="page-hero">
+    <div>
+        <span>✿ FRESHLY ARRANGED</span>
+        <h1>Our Collection</h1>
+        <p>Fresh flowers for every feeling and every moment.</p>
+    </div>
+
+    <div class="hero-decoration">❧</div>
+</section>
+
+
+<section class="shop-layout">
+
+    <aside class="filters">
+
+        <h3>Categories</h3>
+
+        <button class="filter-btn active" onclick="filterProducts('all', this)">
+            All Flowers
+        </button>
+
+        <button class="filter-btn" onclick="filterProducts('bouquet', this)">
+            Bouquets
+        </button>
+
+        <button class="filter-btn" onclick="filterProducts('arrangement', this)">
+            Arrangements
+        </button>
+
+        <button class="filter-btn" onclick="filterProducts('plants', this)">
+            Plants
+        </button>
+
+        <button class="filter-btn" onclick="filterProducts('combo', this)">
+            Combos
+        </button>
+
+        <hr>
+
+        <h3>Price Range</h3>
+
+        <input type="range"
+       min="500"
+       max="5000"
+       value="5000"
+       id="priceRange"
+       aria-label="Maximum price"
+       oninput="updatePrice(this.value)">
+
+        <div class="price-values">
+            <span>₹500</span>
+            <span id="maxPrice">₹5000+</span>
+        </div>
+
+        <hr>
+
+        <h3>Color</h3>
+
+        <div class="color-options">
+            <button type="button" onclick="filterColor('pink')" class="color pink" aria-label="Pink flowers"></button>
+           <button type="button" onclick="filterColor('red')" class="color red" aria-label="Red flowers"></button>
+          <button type="button" onclick="filterColor('yellow')" class="color yellow" aria-label="Yellow flowers"></button>
+          <button type="button" onclick="filterColor('white')" class="color white" aria-label="White flowers"></button>
+          <button type="button" onclick="filterColor('purple')" class="color purple" aria-label="Purple flowers"></button>
+        <button type="button" onclick="filterColor('green')" class="color green" aria-label="Green flowers"></button>
+        </div>
+
+        <div class="help-card">
+            <h3>Need Help<br>Choosing?</h3>
+            <p>We're here to help you pick the perfect blooms.</p>
+            <a href="contact.html">Chat with Us</a>
+        </div>
+    </aside>
+
+
+    <div class="products-section">
+
+        <div class="shop-toolbar">
+            <span id="productCounter">Showing 1–8 of 8 products</span>
+
+              <select id="sortSelect" aria-label="Sort products" onchange="sortProducts()">
+                <option value="popular">Popular</option>
+                <option value="low">Price: Low to High</option>
+                <option value="high">Price: High to Low</option>
+            </select>
+        </div>
+
+        <div class="product-grid" id="productGrid"></div>
+
+    </div>
+
+</section>
+
+
+<footer>
+    <div class="footer-bottom">
+        © 2026 Florea Bloom Stories. Made with ♡
+    </div>
+</footer>
+
+<div class="search-overlay" id="searchOverlay">
+    <button onclick="closeSearch()">×</button>
+    <div>
+        <span>SEARCH FLOREA</span>
+        <input id="searchInput" type="text" placeholder="Search flowers...">
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

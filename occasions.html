@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Occasions — Florea</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="announcement">✦ Free Delivery on Orders Above ₹999 | Same Day Delivery in Select Cities</div>
+
+<header class="navbar">
+    <a href="index.html" class="logo">
+        <span>florea</span>
+        <small>BLOOM STORIES</small>
+    </a>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="occasions.html" class="active">Occasions</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+        <button class="icon-btn" onclick="openSearch()">⌕</button>
+        <a href="login.html" class="icon-btn">♙</a>
+        <a href="cart.html" class="cart-icon">♧<span id="cartCount">0</span></a>
+        <button class="theme-btn" onclick="toggleTheme()">☾</button>
+    </div>
+</header>
+
+
+<section class="page-hero occasion-hero">
+    <span>FLOWERS FOR LIFE'S LITTLE MOMENTS</span>
+    <h1>Say It With Flowers.</h1>
+    <p>Whatever the occasion, let flowers say what words cannot.</p>
+</section>
+
+
+<section class="occasion-page">
+
+    <div class="occasion-large">
+        <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1000&q=90" alt="anniversary">
+
+        <div>
+            <span>FOR LOVE</span>
+            <h2>Anniversaries</h2>
+            <p>Celebrate another beautiful chapter together.</p>
+            <a href="shop.html">Explore Flowers →</a>
+        </div>
+    </div>
+
+
+    <div class="occasion-cards">
+
+        <a href="shop.html" class="big-occasion-card">
+            <img src="https://images.unsplash.com/photo-1526047932273-341f2a7631f9?auto=format&fit=crop&w=700&q=85" alt="birthday">
+            <div>
+                <span>MAKE THEM SMILE</span>
+                <h2>Birthdays</h2>
+                <p>Bright blooms for their brightest day.</p>
+            </div>
+        </a>
+
+        <a href="shop.html" class="big-occasion-card">
+            <img src="https://images.unsplash.com/photo-1591886960571-74d43a9d4166?auto=format&fit=crop&w=700&q=85" alt="congratulation">
+            <div>
+                <span>CHEERS TO YOU</span>
+                <h2>Congratulations</h2>
+                <p>Flowers for every achievement.</p>
+            </div>
+        </a>
+
+        <a href="shop.html?category=getwell" class="big-occasion-card">
+    <img src="https://images.unsplash.com/photo-1559563362-c667ba5f5480?auto=format&fit=crop&w=800&q=90" alt="Get Well Soon flowers" >
+
+    <div>
+        <span>WITH LOVE</span>
+        <h2>Get Well Soon</h2>
+        <p>A little sunshine when they need it most.</p>
+    </div>
+</a>
+
+        <a href="shop.html" class="big-occasion-card">
+            <img src="https://images.unsplash.com/photo-1495231916356-a86217efff12?auto=format&fit=crop&w=700&q=85" alt="no reason">
+            <div>
+                <span>JUST BECAUSE</span>
+                <h2>No Reason Needed</h2>
+                <p>Sometimes flowers are the reason.</p>
+            </div>
+        </a>
+
+    </div>
+
+</section>
+
+
+<footer>
+    <div class="footer-bottom">
+        © 2026 Florea Bloom Stories. Made with ♡
+    </div>
+</footer>
+
+<div class="search-overlay" id="searchOverlay">
+    <button onclick="closeSearch()">×</button>
+    <div>
+        <span>SEARCH FLOREA</span>
+        <input id="searchInput" type="text" placeholder="Search flowers...">
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

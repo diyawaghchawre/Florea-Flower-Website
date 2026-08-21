@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login — Florea</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body class="login-page">
+
+<header class="navbar">
+    <a href="index.html" class="logo">
+        <span>florea</span>
+        <small>BLOOM STORIES</small>
+    </a>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="occasions.html">Occasions</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+        <a href="cart.html" class="cart-icon">♧<span id="cartCount">0</span></a>
+        <button type="button"  class="theme-btn" onclick="toggleTheme()">☾</button>
+    </div>
+</header>
+
+
+<section class="login-container">
+
+    <div class="login-image">
+        <img src="https://images.unsplash.com/photo-1487070183336-b863922373d4?auto=format&fit=crop&w=1000&q=90" alt="florea flowers">
+
+        <div>
+            <span>WELCOME TO FLOREA</span>
+            <h2>Flowers make<br>everything better.</h2>
+        </div>
+    </div>
+
+
+    <div class="login-form">
+
+        <div class="login-logo">
+            <span>florea</span>
+            <small>BLOOM STORIES</small>
+        </div>
+
+        <h1 id="authTitle">Welcome Back</h1>
+        <p id="authSubtitle">Login to manage your orders and wishlist.</p>
+
+        <form onsubmit="loginUser(event)" id="authForm">
+
+            <div id="nameField" class="hidden">
+                <label>Full Name</label>
+                <input type="text" placeholder="Your name">
+            </div>
+
+            <label>Email Address</label>
+            <input type="email" required placeholder="you@example.com">
+
+            <label>Password</label>
+            <input type="password" required placeholder="••••••••">
+
+            <div class="remember">
+                <label>
+                    <input type="checkbox">
+                    Remember me
+                </label>
+
+                <a href="#">Forgot password?</a>
+            </div>
+
+            <button type="button" class="btn primary full">Login →</button>
+
+        </form>
+
+        <p class="switch-auth">
+            <span id="switchText">New to Florea?</span>
+            <button type="button" onclick="toggleAuth()" id="switchBtn">Create Account</button>
+        </p>
+
+    </div>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

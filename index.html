@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Florea — Bloom Stories</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="announcement">
+    ✦ Free Delivery on Orders Above ₹999 &nbsp; | &nbsp; Same Day Delivery in Select Cities
+</div>
+
+<header class="navbar">
+
+    <a href="index.html" class="logo">
+        <span>flor<span>e</span>a</span>
+        <small>BLOOM STORIES</small>
+    </a>
+
+    <nav>
+        <a href="index.html" class="active">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="occasions.html">Occasions</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+
+        <button class="icon-btn" onclick="openSearch()" aria-label="Search">
+            ⌕
+        </button>
+
+        <a href="login.html" class="icon-btn" aria-label="Account">
+            ♙
+        </a>
+
+        <a href="cart.html" class="cart-icon" aria-label="Cart">
+            ♧
+            <span id="cartCount">0</span>
+        </a>
+
+        <button class="theme-btn" onclick="toggleTheme()" aria-label="Toggle dark mode">
+            ☾
+        </button>
+
+    </div>
+
+</header>
+
+
+<main>
+
+<!-- ================= HERO ================= -->
+
+<section class="hero">
+
+    <!-- FULL HERO IMAGE -->
+    <div class="hero-image">
+
+        <img
+            src="https://images.unsplash.com/photo-1563241527-3004b7be0ffd?auto=format&fit=crop&w=2000&q=95"
+            alt="Beautiful fresh flowers"
+        >
+
+    </div>
+
+
+    <!-- CONTENT OVER IMAGE -->
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+
+        <div class="eyebrow">
+            ✿ HANDPICKED WITH LOVE
+        </div>
+
+        <h1>
+            Fresh Flowers.<br>
+            <em>Better Mood.</em>
+        </h1>
+
+        <p>
+            Beautiful blooms, thoughtfully arranged
+            to make every moment feel special.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="shop.html" class="btn primary">
+                Shop Now <span>→</span>
+            </a>
+
+            <a href="occasions.html" class="text-link">
+                Explore Collections ─
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= FEATURES ================= -->
+
+<section class="features">
+
+    <div class="feature">
+
+        <div class="feature-icon">
+            ❧
+        </div>
+
+        <div>
+            <b>Fresh & Premium</b>
+
+            <p>
+                Handpicked blooms<br>
+                just for you
+            </p>
+        </div>
+
+    </div>
+
+
+    <div class="feature">
+
+        <div class="feature-icon">
+            ▱
+        </div>
+
+        <div>
+            <b>Same Day Delivery</b>
+
+            <p>
+                On time, every time.<br>
+                At your doorstep
+            </p>
+        </div>
+
+    </div>
+
+
+    <div class="feature">
+
+        <div class="feature-icon">
+            ♢
+        </div>
+
+        <div>
+            <b>Secure Payments</b>
+
+            <p>
+                100% safe &<br>
+                secured
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= OCCASIONS ================= -->
+
+<section class="moments">
+
+    <div class="section-heading">
+
+        <span>
+            SHOP BY OCCASION ✿
+        </span>
+
+        <h2>
+            For Every Moment
+        </h2>
+
+        <div class="leaf-line">
+            ✦
+        </div>
+
+    </div>
+
+
+    <div class="occasion-grid">
+
+        <a href="shop.html?category=birthday" class="occasion-card">
+
+            <img
+                src="https://images.unsplash.com/photo-1526047932273-341f2a7631f9?auto=format&fit=crop&w=500&q=85"
+                alt="Birthday flowers"
+            >
+
+            <h3>Birthday</h3>
+
+            <p>
+                Make their day<br>
+                extra special
+            </p>
+
+        </a>
+
+
+        <a href="shop.html?category=anniversary" class="occasion-card">
+
+            <img
+                src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=500&q=85"
+                alt="Anniversary flowers"
+            >
+
+            <h3>Anniversary</h3>
+
+            <p>
+                Celebrate love<br>
+                beautifully
+            </p>
+
+        </a>
+
+
+        <a href="shop.html?category=congratulations" class="occasion-card">
+
+            <img
+                src="https://images.unsplash.com/photo-1591886960571-74d43a9d4166?auto=format&fit=crop&w=500&q=85"
+                alt="Congratulations flowers"
+            >
+
+            <h3>Congratulations</h3>
+
+            <p>
+                Cheer for their<br>
+                big moments
+            </p>
+
+        </a>
+
+
+        <a href="shop.html?category=getwell" class="occasion-card">
+
+                <img
+        src="https://images.unsplash.com/photo-1487070183336-b863922373d4?auto=format&fit=crop&w=700&q=90"
+        alt="Get Well Soon flower bouquet"
+    >
+
+
+            <h3>Get Well Soon</h3>
+
+            <p>
+                Send love and<br>
+                positive vibes
+            </p>
+
+        </a>
+
+
+        <a href="shop.html?category=justbecause" class="occasion-card">
+
+            <img
+                src="https://images.unsplash.com/photo-1495231916356-a86217efff12?auto=format&fit=crop&w=500&q=85"
+                alt="Flower bouquet"
+            >
+
+            <h3>Just Because</h3>
+
+            <p>
+                Because every day<br>
+                deserves flowers
+            </p>
+
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- ================= STORY ================= -->
+
+<section class="story-banner">
+
+    <div>
+
+        <span>
+            THE FLOREA STORY
+        </span>
+
+        <h2>
+            Fresh Flowers.<br>
+            Happy Souls.
+        </h2>
+
+    </div>
+
+
+    <div class="story-text">
+
+        <p>
+            We believe in the little things that make life beautiful.
+            Every bouquet is thoughtfully designed to become a part
+            of your story.
+        </p>
+
+        <a href="about.html">
+            Our Story →
+        </a>
+
+    </div>
+
+
+    <img
+        src="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=600&q=85"
+        alt="Florea flower arrangement"
+    >
+
+</section>
+
+</main>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <div class="footer-main">
+
+        <div class="footer-brand">
+
+            <div class="logo">
+
+                <span>
+                    florea
+                </span>
+
+                <small>
+                    BLOOM STORIES
+                </small>
+
+            </div>
+
+            <p>
+                Flowers crafted with emotion,
+                delivered with love.
+            </p>
+
+        </div>
+
+
+        <div>
+
+            <h4>
+                Explore
+            </h4>
+
+            <a href="shop.html">
+                Shop Flowers
+            </a>
+
+            <a href="occasions.html">
+                Occasions
+            </a>
+
+            <a href="about.html">
+                Our Story
+            </a>
+
+        </div>
+
+
+        <div>
+
+            <h4>
+                Help
+            </h4>
+
+            <a href="contact.html">
+                Contact Us
+            </a>
+
+            <a href="login.html">
+                My Account
+            </a>
+
+            <a href="cart.html">
+                My Cart
+            </a>
+
+        </div>
+
+
+        <div>
+
+            <h4>
+                Stay Blooming!
+            </h4>
+
+            <p>
+                Subscribe for floral inspiration.
+            </p>
+
+            <form
+                class="newsletter"
+                onsubmit="subscribe(event)"
+            >
+
+                <input
+                    type="email"
+                    placeholder="Enter your email"
+                    required
+                >
+
+                <button type="button">
+                    Subscribe
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+
+        © 2026 Florea Bloom Stories. Made with ♡
+
+    </div>
+
+</footer>
+
+
+<!-- ================= SEARCH ================= -->
+
+<div
+    class="search-overlay"
+    id="searchOverlay"
+>
+
+    <button onclick="closeSearch()">
+        ×
+    </button>
+
+    <div>
+
+        <span>
+            SEARCH FLOREA
+        </span>
+
+        <input
+            id="searchInput"
+            type="text"
+            placeholder="Search flowers..."
+        >
+
+    </div>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>

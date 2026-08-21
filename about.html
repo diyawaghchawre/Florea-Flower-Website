@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Story — Florea</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="announcement">✦ Free Delivery on Orders Above ₹999 | Same Day Delivery in Select Cities</div>
+
+<header class="navbar">
+    <a href="index.html" class="logo">
+        <span>florea</span>
+        <small>BLOOM STORIES</small>
+    </a>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="occasions.html">Occasions</a>
+        <a href="about.html" class="active">About Us</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+        <button class="icon-btn" onclick="openSearch()">⌕</button>
+        <a href="login.html" class="icon-btn">♙</a>
+        <a href="cart.html" class="cart-icon">♧<span id="cartCount">0</span></a>
+        <button class="theme-btn" onclick="toggleTheme()">☾</button>
+    </div>
+</header>
+
+
+<section class="about-hero">
+
+    <div>
+        <span>OUR STORY</span>
+        <h1>Flowers are<br>little pieces<br>of <em>happiness.</em></h1>
+    </div>
+
+    <img src="https://images.unsplash.com/photo-1527061011665-3652c757a4d4?auto=format&fit=crop&w=1000&q=90">
+
+</section>
+
+
+<section class="about-content">
+
+    <div class="about-title">
+        <span>WHY FLOREA?</span>
+        <h2>More than just<br>a flower shop.</h2>
+    </div>
+
+    <div class="about-copy">
+        <p>
+            Florea was born from a simple idea — that flowers have
+            the power to turn ordinary moments into unforgettable ones.
+        </p>
+
+        <p>
+            From the first stem selected in the morning to the moment
+            your bouquet arrives at someone's doorstep, every detail
+            is handled with care.
+        </p>
+
+        <p>
+            We work with local growers, choose seasonal blooms and
+            design every arrangement by hand.
+        </p>
+    </div>
+
+</section>
+
+
+<section class="values">
+
+    <div class="value">
+        <span>01</span>
+        <h3>Handpicked</h3>
+        <p>Only the freshest flowers make it into our bouquets.</p>
+    </div>
+
+    <div class="value">
+        <span>02</span>
+        <h3>Thoughtfully Designed</h3>
+        <p>Every arrangement tells a different story.</p>
+    </div>
+
+    <div class="value">
+        <span>03</span>
+        <h3>Delivered With Love</h3>
+        <p>Beautifully packed and delivered with care.</p>
+    </div>
+
+</section>
+
+
+<section class="quote-section">
+    <div>“</div>
+    <h2>
+        We don't just<br>
+        deliver flowers.<br>
+        <em>We deliver feelings.</em>
+    </h2>
+</section>
+
+
+<footer>
+    <div class="footer-bottom">
+        © 2026 Florea Bloom Stories. Made with ♡
+    </div>
+</footer>
+
+<div class="search-overlay" id="searchOverlay">
+    <button onclick="closeSearch()">×</button>
+    <div>
+        <span>SEARCH FLOREA</span>
+        <input id="searchInput" type="text" placeholder="Search flowers...">
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Cart — Florea</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="announcement">✦ Free Delivery on Orders Above ₹999 | Same Day Delivery in Select Cities</div>
+
+<header class="navbar">
+    <a href="index.html" class="logo">
+        <span>florea</span>
+        <small>BLOOM STORIES</small>
+    </a>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="occasions.html">Occasions</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+        <a href="login.html" class="icon-btn">♙</a>
+        <a href="cart.html" class="cart-icon active-cart">♧<span id="cartCount">0</span></a>
+        <button class="theme-btn" onclick="toggleTheme()">☾</button>
+    </div>
+</header>
+
+
+<section class="cart-header">
+    <span>YOUR SELECTION</span>
+    <h1>Your Cart</h1>
+</section>
+
+
+<section class="cart-layout">
+
+    <div class="cart-items" id="cartItems"></div>
+
+    <aside class="cart-summary">
+
+        <h2>Order Summary</h2>
+
+        <div>
+            <span>Subtotal</span>
+            <b id="cartSubtotal">₹0</b>
+        </div>
+
+        <div>
+            <span>Delivery</span>
+            <b id="delivery">₹0</b>
+        </div>
+
+        <hr>
+
+        <div class="total">
+            <span>Total</span>
+            <b id="cartTotal">₹0</b>
+        </div>
+
+        <button class="btn primary full" onclick="checkout()">
+            Proceed to Checkout →
+        </button>
+
+        <p class="secure-text">♢ Secure & encrypted checkout</p>
+
+    </aside>
+
+</section>
+
+
+<footer>
+    <div class="footer-bottom">
+        © 2026 Florea Bloom Stories. Made with ♡
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

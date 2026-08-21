@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact — Florea</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="announcement">✦ Free Delivery on Orders Above ₹999 | Same Day Delivery in Select Cities</div>
+
+<header class="navbar">
+    <a href="index.html" class="logo">
+        <span>florea</span>
+        <small>BLOOM STORIES</small>
+    </a>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="occasions.html">Occasions</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html" class="active">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+        <button class="icon-btn" onclick="openSearch()">⌕</button>
+        <a href="login.html" class="icon-btn">♙</a>
+        <a href="cart.html" class="cart-icon">♧<span id="cartCount">0</span></a>
+        <button class="theme-btn" onclick="toggleTheme()">☾</button>
+    </div>
+</header>
+
+
+<section class="contact-hero">
+    <span>WE'D LOVE TO HEAR FROM YOU</span>
+    <h1>Let's talk<br><em>flowers.</em></h1>
+</section>
+
+
+<section class="contact-layout">
+
+    <div class="contact-info">
+
+        <div class="contact-box">
+            <span>VISIT US</span>
+            <h3>Florea Studio</h3>
+            <p>24 Garden Lane,<br>New Delhi, India</p>
+        </div>
+
+        <div class="contact-box">
+            <span>CALL US</span>
+            <h3>+91 98765 43210</h3>
+            <p>Mon – Sat, 9AM – 7PM</p>
+        </div>
+
+        <div class="contact-box">
+            <span>EMAIL</span>
+            <h3>hello@florea.com</h3>
+            <p>We usually reply within 24 hours.</p>
+        </div>
+
+    </div>
+
+
+    <form class="contact-form" onsubmit="sendMessage(event)">
+
+        <h2>Send us a message</h2>
+
+        <label>Your Name</label>
+        <input type="text" required placeholder="Enter your name">
+
+        <label>Email Address</label>
+        <input type="email" required placeholder="you@example.com">
+
+             <label for="subject">Subject</label>
+               <select id="subject" name="subject">
+    <option value="general">General enquiry</option>
+    <option value="order">Order help</option>
+    <option value="custom">Custom bouquet</option>
+    <option value="delivery">Delivery</option>
+            </select>
+
+        <label>Message</label>
+        <textarea rows="6" required placeholder="Tell us what's on your mind..."></textarea>
+
+        <button class="btn primary" type="submit">
+            Send Message →
+        </button>
+
+    </form>
+
+</section>
+
+
+<footer>
+    <div class="footer-bottom">
+        © 2026 Florea Bloom Stories. Made with ♡
+    </div>
+</footer>
+
+<div class="search-overlay" id="searchOverlay">
+    <button onclick="closeSearch()">×</button>
+    <div>
+        <span>SEARCH FLOREA</span>
+        <input id="searchInput" type="text" placeholder="Search flowers...">
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
